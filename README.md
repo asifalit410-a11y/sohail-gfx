@@ -1,0 +1,5 @@
+# Sohail GFX Portfolio — saved revision, 17 December 2026
+Includes the portfolio, showcase, PHP admin panel, contact/order/subscription/review APIs and schema only. Live records, receipts, payment details, tokens and original credentials are excluded.
+Local use: place these files in the Laragon web root and start Apache/PHP and MySQL. Create an empty database. Set DB_HOST, DB_NAME, DB_USER and DB_PASS for the application; import database.sql into that database if needed. The schema initializer in config/db.php also creates the tables.
+Set PORTFOLIO_ADMIN_USER and PORTFOLIO_ADMIN_PASSWORD_HASH, a PHP password_hash value, before the first run to seed an admin. Use admin.php to sign in. Optional: configure PORTFOLIO_INQUIRY_EMAIL, PORTFOLIO_WHATSAPP and PORTFOLIO_FORMSUBMIT_TOKEN privately.
+For hosting: use persistent storage and block HTTP access to config, data and raw uploads. Test login, forms, storage and payment configuration before production. This package is not a deployment.
